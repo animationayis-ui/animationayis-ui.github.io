@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayis Design Portfolio</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="description" content="Ayis Design: estudio creativo de video, animación, diseño, redes sociales y web.">
+<meta property="og:title" content="Ayis Design · Video, animación, diseño y web">
+<meta property="og:description" content="Estudio creativo para creadores y negocios. En español y en inglés.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://animationayis-ui.github.io/">
+<meta property="og:image" content="https://animationayis-ui.github.io/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/ayis-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE a small creative studio's showreel: calm, confident, bilingual
+   IDEA the studio's own brand book: the logo opens it, then chapters of work
+   PICTURE the Ayis Design logo, large, on its own cream paper; then the work in phone frames
+   COLOUR the logo's palette: cream paper, espresso ink, the star's terracotta as the one accent
+   TYPE Fraunces (echoes the logo serif) + Manrope
+   LAYOUT logo intro screen, client strip, services cards, work chapters on alternating bands; phone: one column */
+:root{color-scheme:light;--bg:#ffffff;--cream:#fcf5ed;--ink:#231a13;--soft:#6b5f55;--line:#e9dfd3;--acc:#c4532f;--accd:#a8431f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+html[lang=es] .en,html[lang=en] .es{display:none}
+.band{padding-block:clamp(48px,6vw,96px);padding-inline:max(5vw,16px)}
+.cream{background:var(--cream)}
+.wrap{max-width:1200px;margin:0 auto}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.08;letter-spacing:-.015em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,3.8vw,44px)}
+h3{font-size:clamp(22px,2.2vw,28px)}
+h4{margin:0 0 4px;font-size:17px;font-weight:800}
+p{margin:0}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:58ch}
+.kicker{font-weight:800;color:var(--accd);font-size:15px;margin-bottom:10px}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
+.brand{margin-right:auto;display:block}
+.brand img{height:40px;width:auto}
+.nav{display:flex;gap:22px}
+.nav a{text-decoration:none;font-weight:700;color:var(--soft);font-size:15px}
+.nav a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{font:700 14px Manrope,sans-serif;border:0;background:none;color:var(--soft);padding:8px 14px;border-radius:999px;cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--accd);border-color:var(--accd);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,.lang button:focus-visible,.tile:focus-visible,.phone:focus-visible,.cnav button:focus-visible,.svc a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+
+/* intro */
+.intro{background:var(--cream);min-height:min(86svh,860px);display:grid;place-items:center;text-align:center;padding:clamp(40px,6vw,80px) max(5vw,16px)}
+.intro-in{display:grid;justify-items:center;gap:22px;max-width:760px}
+.intro .mark{width:min(560px,82vw);height:auto;animation:rise 1s ease-out both}
+.intro h1{font-size:clamp(26px,3.2vw,38px);max-width:22ch}
+.intro .lead{margin:0 auto}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+@keyframes rise{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+
+/* clients */
+.trust{padding:22px max(5vw,16px);border-bottom:1px solid var(--line)}
+.trustrow{display:flex;align-items:center;justify-content:center;gap:14px 30px;flex-wrap:wrap}
+.trustlbl{font-weight:800;color:var(--soft);font-size:14px}
+.trustlogos{display:flex;align-items:center;justify-content:center;gap:12px 26px;flex-wrap:wrap}
+.trustlogos img{height:60px;width:60px;object-fit:contain;border-radius:12px;background:#fff;border:1px solid var(--line);padding:4px}
+.trustlogos img.w{width:150px;padding:6px 10px}
+.trustlogos img.m{width:80px}
+.trustlogos img.dark{background:#000;border-color:#000}
+
+/* section heads */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:36px}
+.chap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px 48px;align-items:end;margin:0 0 26px}
+.chap p{color:var(--soft)}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.svc section{grid-column:span 2;background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.svc section:nth-child(-n+2){grid-column:span 3}
+.svc ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;color:var(--soft)}
+.svc li{display:grid;grid-template-columns:10px minmax(0,1fr);gap:10px}
+.svc li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc);margin-top:9px}
+.svc a{margin-top:auto;font-weight:800;color:var(--accd);text-decoration:none}
+.svc a:hover{text-decoration:underline}
+
+/* phones */
+.reel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.6vw,36px)}
+.reel figure{margin:0;display:grid;gap:14px;align-content:start}
+.phone{position:relative;background:#14100c;border-radius:30px;padding:9px;cursor:pointer;border:0;width:100%;color:#fff;box-shadow:0 24px 40px -28px rgba(35,26,19,.6)}
+.phone video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:22px;background:#2a221b}
+.phone .snd{position:absolute;right:18px;bottom:18px;background:rgba(0,0,0,.7);color:#fff;font:700 13px Manrope,sans-serif;padding:7px 12px;border-radius:999px}
+.anim .phone .snd{left:50%;right:auto;bottom:50%;transform:translate(-50%,50%);font-size:15px;padding:12px 20px;background:var(--accd)}
+.reel figcaption p{color:var(--soft);font-size:15px;margin-top:4px}
+.who{font-size:13px;font-weight:800;color:var(--accd)}
+
+/* image tiles */
+.tile{display:block;width:100%;padding:0;border:0;background:var(--cream);cursor:zoom-in;border-radius:14px;overflow:hidden;position:relative;margin:0}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.tile:hover img{transform:scale(1.03)}
+.tile span{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.72);color:#fff;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+.g-tall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.g-tall .tile{aspect-ratio:9/16}
+.g-feed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.g-feed .tile{aspect-ratio:4/5}
+.sub{font-weight:800;font-size:15px;color:var(--soft);margin:34px 0 14px}
+.sub:first-of-type{margin-top:0}
+.carhead{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:34px 0 14px}
+.carhead .sub{margin:0}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.car>.tile{flex:0 0 min(300px,74vw);aspect-ratio:819/1080;scroll-snap-align:start}
+.cnav{display:flex;gap:10px}
+.cnav button{width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:#fff;color:var(--ink);font:800 18px Manrope,sans-serif;cursor:pointer}
+.g-logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.g-logos .tile{aspect-ratio:1;background:#fff;border:1px solid var(--line)}
+.g-logos .tile img{object-fit:contain}
+.g-wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:16px;margin-top:16px;align-items:stretch}
+.g-wide .tile{background:#fff;border:1px solid var(--line)}
+.g-wide .tile img{object-fit:contain}
+
+/* web demo */
+.webdemo{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:center}
+.browser{border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 22px 44px -30px rgba(0,0,0,.5);background:#fff;color:#111}
+.bbar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#ece8e2}
+.bbar i{width:11px;height:11px;border-radius:50%;background:#cfc8bd}
+.bbar span{margin-left:10px;background:#fff;border-radius:6px;padding:3px 12px;font-size:13px;color:#555;flex:1;max-width:320px}
+.site{background:#101820;color:#fff}
+.snav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 24px;font-size:14px;color:#cfd6dc}
+.snav b{font-family:Fraunces,Georgia,serif;font-size:20px;color:#fff}
+.shero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;padding:18px 24px 26px;align-items:center}
+.skick{color:#f2b33d;font-weight:800;font-size:14px}
+.stitle{font-family:Fraunces,Georgia,serif;font-size:clamp(26px,3.4vw,42px);line-height:1.05;margin:6px 0 10px}
+.ssub{color:#cfd6dc;font-size:15px;margin-bottom:16px}
+.sbtn,.abtn{display:inline-block;background:#c4532f;color:#fff;font-weight:800;border-radius:999px;padding:11px 20px;font-size:14px}
+.spole{height:180px;border-radius:90px;max-width:90px;margin:0 auto;width:100%;background:repeating-linear-gradient(-35deg,#e23b3b 0 16px,#fff 16px 32px,#2f5fd0 32px 48px,#fff 48px 64px);box-shadow:inset -10px 0 0 rgba(0,0,0,.18),0 0 0 6px #2a333c}
+.sprices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#fff;color:#111}
+.sprices div{padding:14px 24px;border-right:1px solid #eee;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.sprices div>span{white-space:nowrap;font-weight:800;color:#a8431f}
+.sec{padding:16px 24px 8px;background:#fff;color:#111;font-weight:800;font-size:15px}
+.sgal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:0 24px 18px;background:#fff}
+.sgal i{aspect-ratio:1;border-radius:8px;display:block}
+.sgal i:nth-child(1){background:linear-gradient(160deg,#2a333c,#101820 60%,#c4532f)}
+.sgal i:nth-child(2){background:linear-gradient(200deg,#f2b33d,#8a5a1c)}
+.sgal i:nth-child(3){background:linear-gradient(140deg,#101820,#3c4a57)}
+.sgal i:nth-child(4){background:linear-gradient(180deg,#c9b8a3,#6b5a48)}
+.sinfo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:16px 24px 22px;background:#f4f1ec;color:#222;font-size:14px}
+.sinfo b{display:block;font-size:13px;color:#666}
+.app{cursor:default;max-width:300px;margin:0 auto}
+.appscreen{background:#fff;color:#111;border-radius:22px;padding:22px 16px;aspect-ratio:9/17;display:flex;flex-direction:column;gap:10px}
+.atop{font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:700}
+.alabel{font-size:13px;color:#666;font-weight:700}
+.days,.slots{display:grid;gap:8px}
+.days{grid-template-columns:repeat(4,minmax(0,1fr))}
+.slots{grid-template-columns:repeat(3,minmax(0,1fr))}
+.days span,.slots span{border:1px solid #ddd;border-radius:10px;text-align:center;padding:8px 2px;font-size:13px}
+.days b{display:block;font-size:18px}
+.days .on,.slots .on{background:#101820;color:#fff;border-color:#101820}
+.asum{display:flex;justify-content:space-between;margin-top:auto;padding-top:10px;border-top:1px solid #eee;font-size:15px}
+.abtn{text-align:center}
+
+/* chapters */
+.chapter+.chapter{margin-top:clamp(56px,7vw,96px);padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.quotes figure{grid-column:span 2;margin:0;padding:26px;border-radius:20px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.quotes figure:nth-child(n+4){grid-column:span 3}
+.quotes blockquote{margin:0;font-size:17px;line-height:1.55}
+.quotes blockquote::before{content:"\201C";display:block;font-family:Fraunces,Georgia,serif;font-size:56px;line-height:.6;color:var(--acc);margin-bottom:8px}
+.quotes figcaption{display:flex;align-items:center;gap:12px}
+.quotes figcaption img,.qi{width:46px;height:46px;border-radius:50%;object-fit:contain;background:#fff;border:1px solid var(--line);flex:none}
+.quotes figcaption img.dk{background:#000;border-color:#000}
+.qi{display:grid;place-items:center;background:var(--ink);color:#fff;font-weight:800;font-size:14px;border:0}
+.quotes figcaption b{display:block}
+.quotes figcaption span span{color:var(--soft);font-size:14px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;counter-reset:s;list-style:none;margin:0;padding:0}
+.steps li{counter-increment:s;border-top:2px solid var(--ink);padding-top:18px}
+.steps li::before{content:counter(s);font-family:Fraunces,Georgia,serif;font-size:46px;font-weight:700;line-height:1;color:var(--acc);display:block;margin-bottom:12px}
+.steps p{color:var(--soft);margin-top:4px}
+.steps h3{font:800 17px/1.3 Manrope,system-ui,sans-serif;letter-spacing:0}
+
+/* contact */
+.contact{background:var(--ink);color:#fcf5ed}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:center}
+.contact .lead{color:#d9cfc3;margin-top:14px}
+.contact .ctas{justify-content:flex-start;margin-top:26px}
+.contact .btn{border-color:#fcf5ed;color:#fcf5ed}
+.contact .btn.main{border-color:var(--accd);color:#fff}
+.ways{display:flex;flex-wrap:wrap;gap:12px 36px;margin:26px 0 0}
+.ways dt{font-size:13px;color:#b5aa9d}
+.ways dd{margin:0;font-weight:700;font-size:17px;white-space:nowrap;user-select:all}
+.cardlogo{background:var(--cream);border-radius:24px;padding:28px;justify-self:center;width:min(360px,100%)}
+.foot{padding:22px max(5vw,16px);font-size:14px;color:#b5aa9d;background:var(--ink);border-top:1px solid #3a2e25;text-align:center}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,900px);max-height:92vh}
+dialog::backdrop{background:rgba(20,15,11,.9)}
+dialog img{max-height:84vh;width:auto;margin:0 auto;border-radius:12px}
+.lb-bar{display:flex;justify-content:center;gap:10px;margin-top:12px}
+.lb-bar button{min-width:48px;height:48px;border-radius:999px;border:0;background:#fcf5ed;color:var(--ink);font:800 16px Manrope,sans-serif;cursor:pointer;padding:0 16px}
+
+@media(max-width:960px){
+.nav{display:none}
+.head,.chap{grid-template-columns:minmax(0,1fr)}
+.svc section,.svc section:nth-child(-n+2){grid-column:span 3}
+.svc section:last-child{grid-column:1/-1}
+.quotes figure,.quotes figure:nth-child(n+4){grid-column:span 3}
+.quotes figure:last-child{grid-column:1/-1}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.webdemo{grid-template-columns:minmax(0,1fr)}
+.g-logos{grid-template-columns:repeat(2,minmax(0,1fr))}
+.contact .wrap{grid-template-columns:minmax(0,1fr)}
+.cardlogo{justify-self:start;width:min(260px,100%)}
+}
+@media(max-width:640px){
+.svc,.quotes{grid-template-columns:minmax(0,1fr)}
+.svc section,.svc section:nth-child(-n+2),.svc section:last-child,.quotes figure,.quotes figure:nth-child(n+4),.quotes figure:last-child{grid-column:auto}
+.steps{grid-template-columns:minmax(0,1fr)}
+.reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px)}
+.reel figure{flex:0 0 72vw;scroll-snap-align:center}
+.g-tall{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g-feed{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g-wide{grid-template-columns:minmax(0,1fr)}
+.shero{grid-template-columns:minmax(0,1fr)}.spole{display:none}
+.sprices,.sinfo{grid-template-columns:minmax(0,1fr)}
+.sprices div{border-right:0;border-bottom:1px solid #eee}
+.brand img{height:34px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.intro .mark{animation:none}.tile img{transition:none}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#inicio" aria-label="Ayis Design"><img src="media/ayis-logo-mark.png" alt="Ayis Design"></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#servicios"><span class="es">Servicios</span><span class="en">Services</span></a>
+      <a href="#trabajos"><span class="es">Trabajos</span><span class="en">Work</span></a>
+      <a href="#opiniones"><span class="es">Opiniones</span><span class="en">Reviews</span></a>
+      <a href="#proceso"><span class="es">Proceso</span><span class="en">Process</span></a>
+      <a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="lang-es" data-l="es">ES</button>
+      <button type="button" id="lang-en" data-l="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="intro" id="inicio">
+  <div class="intro-in">
+    <img class="mark" src="media/ayis-logo-mark.png" alt="Ayis Design" width="777" height="539">
+    <h1><span class="es">Estudio creativo de video, animación y diseño</span><span class="en">A creative studio for video, animation and design</span></h1>
+    <p class="lead"><span class="es">Ayudamos a creadores y negocios a verse profesionales en redes: editamos, animamos, diseñamos y construimos su web. En español y en inglés.</span><span class="en">We help creators and businesses look professional online: we edit, animate, design and build their website. In English and Spanish.</span></p>
+    <div class="ctas">
+      <a class="btn main" href="#trabajos"><span class="es">Ver trabajos</span><span class="en">See our work</span></a>
+      <a class="btn" href="#contacto"><span class="es">Pide una cotización</span><span class="en">Get a quote</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="trust" aria-label="Clients">
+  <div class="wrap trustrow">
+    <p class="trustlbl"><span class="es">Han confiado en nosotros</span><span class="en">Trusted by</span></p>
+    <div class="trustlogos">
+      <img src="media/logo-ae-parts.jpg" alt="AE Parts">
+      <img class="w" src="media/logo-df-wireless.png" alt="DF Wireless">
+      <img class="w" src="media/logo-mobilfix.jpg" alt="MobilFix Technology">
+      <img src="media/logo-credit-ya.jpg" alt="Credit Ya Mobiles">
+      <img class="m" src="media/logo-apple-rodeo.jpg" alt="Apple Rodeo">
+      <img src="media/logo-am.jpg" alt="Vida en Movimiento">
+      <img src="media/logo-hermes-balza.jpg" alt="Hermes Balza">
+      <img src="media/logo-el-orco.png" alt="El Orco">
+    </div>
+  </div>
+</section>
+
+<section class="band cream" id="servicios">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker"><span class="es">Servicios</span><span class="en">Services</span></p><h2><span class="es">Todo lo que tu marca necesita, en un solo lugar</span><span class="en">Everything your brand needs, in one place</span></h2></div>
+      <p class="lead"><span class="es">Por pieza o en paquete mensual. Te cotizamos según lo que necesites.</span><span class="en">Per piece or as a monthly package. We quote based on what you need.</span></p>
+    </div>
+    <div class="svc">
+      <section>
+        <h3><span class="es">Edición de video</span><span class="en">Video editing</span></h3>
+        <ul>
+          <li><span class="es">Reels, TikToks y Shorts con subtítulos animados</span><span class="en">Reels, TikToks and Shorts with animated captions</span></li>
+          <li><span class="es">Clips de streams y videos de YouTube</span><span class="en">Stream clips and YouTube videos</span></li>
+          <li><span class="es">Promos, anuncios y motion graphics</span><span class="en">Promos, ads and motion graphics</span></li>
+          <li><span class="es">Voz en off en español e inglés</span><span class="en">Voiceover in English and Spanish</span></li>
+        </ul>
+        <a href="#video"><span class="es">Ver videos →</span><span class="en">See videos →</span></a>
+      </section>
+      <section>
+        <h3><span class="es">Animación</span><span class="en">Animation</span></h3>
+        <ul>
+          <li><span class="es">Series animadas para redes</span><span class="en">Animated series for social media</span></li>
+          <li><span class="es">Personajes y escenarios propios</span><span class="en">Original characters and sets</span></li>
+          <li><span class="es">Historias narradas con voz y subtítulos</span><span class="en">Narrated stories with voice and captions</span></li>
+        </ul>
+        <a href="#animacion"><span class="es">Ver animaciones →</span><span class="en">See animations →</span></a>
+      </section>
+      <section>
+        <h3><span class="es">Diseño gráfico</span><span class="en">Graphic design</span></h3>
+        <ul>
+          <li><span class="es">Flyers, posts y carruseles</span><span class="en">Flyers, posts and carousels</span></li>
+          <li><span class="es">Logos, tarjetas y banners</span><span class="en">Logos, business cards and banners</span></li>
+          <li><span class="es">Miniaturas y portadas</span><span class="en">Thumbnails and covers</span></li>
+          <li><span class="es">Edición y retoque de fotos</span><span class="en">Photo editing and retouching</span></li>
+        </ul>
+        <a href="#diseno"><span class="es">Ver diseños →</span><span class="en">See designs →</span></a>
+      </section>
+      <section>
+        <h3><span class="es">Redes sociales</span><span class="en">Social media</span></h3>
+        <ul>
+          <li><span class="es">Plan de contenido mensual</span><span class="en">Monthly content plan</span></li>
+          <li><span class="es">Diseño y publicación por ti</span><span class="en">Design and posting for you</span></li>
+          <li><span class="es">Textos, hashtags y reporte mensual</span><span class="en">Captions, hashtags and monthly report</span></li>
+        </ul>
+        <a href="#contacto"><span class="es">Pide tu plan →</span><span class="en">Ask for a plan →</span></a>
+      </section>
+      <section>
+        <h3><span class="es">Web y apps</span><span class="en">Web and apps</span></h3>
+        <ul>
+          <li><span class="es">Páginas web y landing pages</span><span class="en">Websites and landing pages</span></li>
+          <li><span class="es">Menús y catálogos con QR</span><span class="en">Digital menus and catalogs with QR</span></li>
+          <li><span class="es">Apps de reservas y pedidos</span><span class="en">Booking and ordering apps</span></li>
+        </ul>
+        <a href="#web"><span class="es">Ver ejemplo →</span><span class="en">See example →</span></a>
+      </section>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="trabajos">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker"><span class="es">Trabajos</span><span class="en">Work</span></p><h2><span class="es">Algunos proyectos recientes</span><span class="en">Some recent projects</span></h2></div>
+      <p class="lead"><span class="es">Toca cualquier diseño para verlo en grande, y cualquier video para escucharlo.</span><span class="en">Tap any design to see it full size, and any video to hear it.</span></p>
+    </div>
+
+    <div class="chapter" id="video">
+      <div class="chap"><h3><span class="es">Video para redes</span><span class="en">Social video</span></h3><p><span class="es">Reels con subtítulos, promos de eventos y motion graphics.</span><span class="en">Captioned reels, event promos and motion graphics.</span></p></div>
+      <div class="reel">
+        <figure>
+          <button class="phone" type="button" aria-label="Play with sound"><video src="media/reel-fisio.mp4" poster="media/reel-fisio-poster.jpg" muted loop playsinline autoplay preload="metadata"></video><span class="snd"><span class="es">Activar sonido</span><span class="en">Sound on</span></span></button>
+          <figcaption><span class="who">Vida en Movimiento</span><h4><span class="es">Reel educativo</span><span class="en">Educational reel</span></h4><p><span class="es">Subtítulos palabra por palabra, notas animadas y cortes al ritmo de la voz.</span><span class="en">Word-by-word captions, animated callouts and cuts timed to the voice.</span></p></figcaption>
+        </figure>
+        <figure>
+          <button class="phone" type="button" aria-label="Play with sound"><video src="media/promo-stream.mp4" poster="media/promo-stream-poster.jpg" muted loop playsinline autoplay preload="metadata"></video><span class="snd"><span class="es">Activar sonido</span><span class="en">Sound on</span></span></button>
+          <figcaption><span class="who">El Orco</span><h4><span class="es">Promo de transmisión</span><span class="en">Stream launch promo</span></h4><p><span class="es">Tráiler vertical con cuenta regresiva que cierra con el flyer del evento.</span><span class="en">Vertical trailer with a countdown that ends on the event flyer.</span></p></figcaption>
+        </figure>
+        <figure>
+          <button class="phone" type="button" aria-label="Play with sound"><video src="media/mapa-ae-parts.mp4" poster="media/mapa-ae-parts-poster.jpg" muted loop playsinline autoplay preload="metadata"></video><span class="snd"><span class="es">Activar sonido</span><span class="en">Sound on</span></span></button>
+          <figcaption><span class="who">AE Parts</span><h4><span class="es">Mapa animado de ubicación</span><span class="en">Animated location map</span></h4><p><span class="es">Motion graphics que llevan al cliente hasta la tienda.</span><span class="en">Motion graphics that walk customers to the store.</span></p></figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="chapter" id="animacion">
+      <div class="chap"><h3><span class="es">Animación y series</span><span class="en">Animation and series</span></h3><p><span class="es">Personajes, escenarios y series completas, con voces, subtítulos y efectos.</span><span class="en">Characters, sets and full series, with voices, captions and sound effects.</span></p></div>
+      <div class="reel anim">
+        <figure>
+          <button class="phone" type="button" aria-label="Play"><video src="media/anim-esperanza.mp4" poster="media/anim-esperanza-poster.jpg" playsinline preload="none"></video><span class="snd"><span class="es">▶ Ver episodio</span><span class="en">▶ Watch episode</span></span></button>
+          <figcaption><span class="who"><span class="es">Serie animada</span><span class="en">Animated series</span></span><h4>Edificio Esperanza</h4><p><span class="es">Comedia de vecinos con un edificio lleno de personajes y chat de grupo animado.</span><span class="en">A neighbor comedy with a building full of characters and an animated group chat.</span></p></figcaption>
+        </figure>
+        <figure>
+          <button class="phone" type="button" aria-label="Play"><video src="media/anim-van-basten.mp4" poster="media/thumb-van-basten.jpg" playsinline preload="none"></video><span class="snd"><span class="es">▶ Ver episodio</span><span class="en">▶ Watch episode</span></span></button>
+          <figcaption><span class="who"><span class="es">Serie de historias</span><span class="en">Story series</span></span><h4><span class="es">Van Basten: lo tuvo todo</span><span class="en">Van Basten: he had it all</span></h4><p><span class="es">Historias del fútbol con animación, narración y ritmo de reel.</span><span class="en">Football stories with animation, narration and reel pacing.</span></p></figcaption>
+        </figure>
+        <figure>
+          <button class="phone" type="button" aria-label="Play"><video src="media/anim-silla.mp4" poster="media/thumb-silla.jpg" playsinline preload="none"></video><span class="snd"><span class="es">▶ Ver episodio</span><span class="en">▶ Watch episode</span></span></button>
+          <figcaption><span class="who"><span class="es">Serie de humor</span><span class="en">Comedy series</span></span><h4><span class="es">Mejoré mi silla de oficina</span><span class="en">I upgraded my office chair</span></h4><p><span class="es">Humor absurdo en 3D estilo bloques, de la oficina al espacio.</span><span class="en">Absurd blocky 3D humor, from the office to outer space.</span></p></figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="chapter" id="diseno">
+      <div class="chap"><h3><span class="es">Diseño para redes</span><span class="en">Social media design</span></h3><p><span class="es">Flyers, posts y carruseles para tiendas, servicio técnico y salud.</span><span class="en">Flyers, posts and carousels for stores, repair shops and health businesses.</span></p></div>
+      <p class="sub"><span class="es">Historias y flyers verticales</span><span class="en">Stories and vertical flyers</span></p>
+      <div class="g-tall" id="g-tall"></div>
+      <p class="sub"><span class="es">Posts para el feed</span><span class="en">Feed posts</span></p>
+      <div class="g-feed" id="g-feed"></div>
+      <div class="carhead"><p class="sub"><span class="es">Carrusel educativo · Apple Rodeo</span><span class="en">Educational carousel · Apple Rodeo</span></p><div class="cnav"><button type="button" id="car-prev" aria-label="Previous">&#8592;</button><button type="button" id="car-next" aria-label="Next">&#8594;</button></div></div>
+      <div class="car" id="car"></div>
+    </div>
+
+    <div class="chapter" id="marca">
+      <div class="chap"><h3><span class="es">Logos e identidad</span><span class="en">Logos and identity</span></h3><p><span class="es">Desde el logo hasta las tarjetas de presentación y el banner.</span><span class="en">From the logo to business cards and banners.</span></p></div>
+      <div class="g-logos" id="g-logos"></div>
+      <div class="g-wide" id="g-wide"></div>
+    </div>
+
+    <div class="chapter" id="web">
+      <div class="chap"><h3><span class="es">Páginas web y apps</span><span class="en">Websites and apps</span></h3><p><span class="es">Páginas para tu negocio, menús digitales y apps de reservas que funcionan en el celular. Esta misma página la hicimos nosotros.</span><span class="en">Business websites, digital menus and booking apps that work on any phone. We built this very page.</span></p></div>
+      <div class="webdemo">
+        <div class="browser" aria-label="Website example">
+          <div class="bbar"><i></i><i></i><i></i><span>elfilobarberia.com</span></div>
+          <div class="site">
+            <div class="snav"><b>El Filo</b><span><span class="es">Servicios · Galería · Reservar</span><span class="en">Services · Gallery · Book</span></span></div>
+            <div class="shero">
+              <div>
+                <p class="skick"><span class="es">Barbería en Houston</span><span class="en">Houston barbershop</span></p>
+                <p class="stitle"><span class="es">Tu corte, a tu hora.</span><span class="en">Your cut, on your time.</span></p>
+                <p class="ssub"><span class="es">Reserva en 30 segundos desde tu celular.</span><span class="en">Book in 30 seconds from your phone.</span></p>
+                <span class="sbtn"><span class="es">Reservar ahora</span><span class="en">Book now</span></span>
+              </div>
+              <div class="spole" aria-hidden="true"></div>
+            </div>
+            <div class="sprices">
+              <div><b><span class="es">Corte</span><span class="en">Haircut</span></b><span>$25</span></div>
+              <div><b><span class="es">Corte + barba</span><span class="en">Cut + beard</span></b><span>$35</span></div>
+              <div><b><span class="es">Niños</span><span class="en">Kids</span></b><span>$18</span></div>
+            </div>
+            <p class="sec"><span class="es">Nuestros cortes</span><span class="en">Our cuts</span></p>
+            <div class="sgal" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <div class="sinfo">
+              <div><b><span class="es">Horario</span><span class="en">Hours</span></b><span class="es">Lun a sáb · 9 am – 8 pm</span><span class="en">Mon–Sat · 9 am – 8 pm</span></div>
+              <div><b><span class="es">Dónde</span><span class="en">Where</span></b>Bellaire Blvd, Houston, TX</div>
+              <div><b>WhatsApp</b><span class="es">Reserva o pregunta</span><span class="en">Book or ask</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="phone app" aria-label="App example">
+          <div class="appscreen">
+            <p class="atop"><span class="es">Reservar cita</span><span class="en">Book a visit</span></p>
+            <p class="alabel"><span class="es">Elige día</span><span class="en">Pick a day</span></p>
+            <div class="days"><span>Lu<b>1</b></span><span class="on">Ma<b>2</b></span><span>Mi<b>3</b></span><span>Ju<b>4</b></span></div>
+            <p class="alabel"><span class="es">Horas libres</span><span class="en">Open times</span></p>
+            <div class="slots"><span>10:00</span><span>11:30</span><span class="on">1:00</span><span>3:30</span><span>5:00</span><span>6:30</span></div>
+            <div class="asum"><span><span class="es">Corte + barba</span><span class="en">Cut + beard</span></span><b>$35</b></div>
+            <span class="abtn"><span class="es">Confirmar · Ma 2, 1:00 PM</span><span class="en">Confirm · Tue 2, 1:00 PM</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band cream" id="opiniones">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker"><span class="es">Opiniones</span><span class="en">Reviews</span></p><h2><span class="es">Lo que dicen nuestros clientes</span><span class="en">What our clients say</span></h2></div>
+    </div>
+    <div class="quotes">
+      <figure><blockquote><span class="es">Los flyers y videos de Ayis Design le dieron otra cara a nuestras redes. Siempre entregan a tiempo y entienden lo que pedimos a la primera.</span><span class="en">Ayis Design's flyers and videos gave our social media a whole new look. They always deliver on time and get what we ask for the first time.</span></blockquote><figcaption><img src="media/logo-ae-parts.jpg" alt=""><span><b>AE Parts</b><span class="es">Repuestos y reparación de celulares</span><span class="en">Phone parts and repair</span></span></figcaption></figure>
+      <figure><blockquote><span class="es">Necesitábamos posts que se vieran profesionales para la tienda y Ayis Design nos dio justo eso. Muy fáciles de trabajar y siempre puntuales.</span><span class="en">We needed posts that looked professional for the store and Ayis Design delivered exactly that. Very easy to work with and always on time.</span></blockquote><figcaption><img src="media/logo-df-wireless.png" alt=""><span><b>DF Wireless</b><span class="es">Tienda y servicio técnico, Illinois</span><span class="en">Phone store and repair, Illinois</span></span></figcaption></figure>
+      <figure><blockquote><span class="es">Nos encantó la edición de nuestros reels: los subtítulos y las animaciones hacen que los videos se entiendan mucho mejor. Trabajar con Ayis Design es muy sencillo.</span><span class="en">We loved the editing on our reels: the captions and animations make the videos so much easier to follow. Working with Ayis Design is very easy.</span></blockquote><figcaption><img src="media/logo-am.jpg" alt=""><span><b>Vida en Movimiento</b><span class="es">Fisioterapia</span><span class="en">Physical therapy</span></span></figcaption></figure>
+      <figure><blockquote><span class="es">Ayis Design creó nuestro logo y nuestro banner. Quedamos muy contentos con el resultado y con lo rápido que trabajaron.</span><span class="en">Ayis Design created our logo and banner. We're very happy with the result and with how fast they worked.</span></blockquote><figcaption><img src="media/logo-credit-ya.jpg" alt=""><span><b>Credit Ya Mobiles</b><span class="es">Celulares con financiamiento</span><span class="en">Phones with financing</span></span></figcaption></figure>
+      <figure><blockquote><span class="es">La promo del estreno de GTA VI quedó brutal. Ayis Design entendió el estilo que quería para mi canal desde el primer día.</span><span class="en">The GTA VI premiere promo came out amazing. Ayis Design got the style I wanted for my channel from day one.</span></blockquote><figcaption><img src="media/logo-el-orco.png" alt=""><span><b>El Orco</b><span class="es">Streamer en Kick y TikTok</span><span class="en">Kick and TikTok streamer</span></span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="proceso">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker"><span class="es">Proceso</span><span class="en">Process</span></p><h2><span class="es">Cómo trabajamos</span><span class="en">How we work</span></h2></div>
+      <p class="lead"><span class="es">Simple y claro, desde el primer mensaje hasta la entrega.</span><span class="en">Simple and clear, from the first message to delivery.</span></p>
+    </div>
+    <ol class="steps">
+      <li><h3><span class="es">Nos escribes</span><span class="en">You message us</span></h3><p><span class="es">Por WhatsApp o correo, cuéntanos qué necesitas.</span><span class="en">On WhatsApp or email, tell us what you need.</span></p></li>
+      <li><h3><span class="es">Aterrizamos la idea</span><span class="en">We shape the idea</span></h3><p><span class="es">Vemos juntos cómo lo quieres: estilo, mensaje y dónde se va a publicar.</span><span class="en">Together we define how you want it: style, message and where it will be posted.</span></p></li>
+      <li><h3><span class="es">Cotización y fecha</span><span class="en">Quote and date</span></h3><p><span class="es">Te damos el precio y el tiempo de entrega antes de empezar.</span><span class="en">You get the price and delivery time before we start.</span></p></li>
+      <li><h3><span class="es">Entrega y ajustes</span><span class="en">Delivery and tweaks</span></h3><p><span class="es">Te entregamos y ajustamos los detalles hasta que quede como lo quieres.</span><span class="en">We deliver and fine-tune the details until it's just right.</span></p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band contact" id="contacto">
+  <div class="wrap">
+    <div>
+      <h2><span class="es">¿Hacemos el tuyo?</span><span class="en">Shall we make yours?</span></h2>
+      <p class="lead"><span class="es">Escríbenos por WhatsApp o correo y cuéntanos qué necesitas. Te mandamos una idea y una cotización.</span><span class="en">Message us on WhatsApp or email and tell us what you need. We'll send back an idea and a quote.</span></p>
+      <div class="ctas">
+        <a class="btn main" href="https://wa.me/584121215314" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn" href="mailto:animationayis@gmail.com"><span class="es">Correo</span><span class="en">Email</span></a>
+      </div>
+      <dl class="ways">
+        <div><dt>WhatsApp</dt><dd>+58 412 121 5314</dd></div>
+        <div><dt><span class="es">Correo</span><span class="en">Email</span></dt><dd>animationayis@gmail.com</dd></div>
+      </dl>
+    </div>
+    <div class="cardlogo"><img src="media/ayis-logo-mark.png" alt="Ayis Design"></div>
+  </div>
+</section>
+</main>
+<footer class="foot">© 2026 Ayis Design · <span class="es">Video, animación, diseño, redes y web</span><span class="en">Video, animation, design, social media and web</span></footer>
+
+<dialog id="lb" aria-label="Image viewer">
+  <img id="lb-img" alt="">
+  <div class="lb-bar"><button type="button" id="lb-prev" aria-label="Previous">&#8592;</button><button type="button" id="lb-close"><span class="es">Cerrar</span><span class="en">Close</span></button><button type="button" id="lb-next" aria-label="Next">&#8594;</button></div>
+</dialog>
+
+<script>
+{
+const tall=[['df-calienta','DF Wireless'],['df-borrosas','DF Wireless'],['df-xbox','DF Wireless'],['df-ps5','DF Wireless']];
+const feed=[['ae-wtf-cambiarla','AE Parts'],['df-mojado','DF Wireless'],['am-fisio','Vida en Movimiento'],['ae-tecnico','AE Parts'],['ae-wtf-apague','AE Parts'],['ae-bateria','AE Parts']];
+const car=[['rodeo-original','1'],['rodeo-etiqueta','2'],['rodeo-metal','3'],['rodeo-usbc','4'],['rodeo-trasera','5'],['rodeo-iphone','6']];
+const logos=[['logo-ae-parts','AE Parts'],['logo-credit-ya','Credit Ya Mobiles'],['logo-am','Vida en Movimiento'],['logo-hermes-balza','Hermes Balza']];
+const wide=[['ae-tarjetas','AE Parts'],['credit-ya-banner','Credit Ya Mobiles']];
+const all=[];
+const tile=([f,label])=>{all.push(f);return `<button class="tile" type="button" data-i="${all.length-1}"><img src="media/${f}.jpg" alt="${label}" loading="lazy"><span>${label}</span></button>`};
+const fill=(id,list)=>{document.getElementById(id).innerHTML=list.map(tile).join('')};
+fill('g-tall',tall);fill('g-feed',feed);
+document.getElementById('car').innerHTML=car.map(([f,n])=>tile([f,n+'/6'])).join('');
+fill('g-logos',logos);fill('g-wide',wide);
+
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img');let cur=0;
+const show=i=>{cur=(i+all.length)%all.length;lbImg.src='media/'+all[cur]+'.jpg'};
+document.addEventListener('click',e=>{const t=e.target.closest('.tile');if(!t)return;show(+t.dataset.i);try{lb.showModal()}catch(_){}});
+document.getElementById('lb-close').onclick=()=>lb.close();
+document.getElementById('lb-prev').onclick=()=>show(cur-1);
+document.getElementById('lb-next').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+
+const carEl=document.getElementById('car');
+const step=d=>{const w=carEl.firstElementChild?carEl.firstElementChild.getBoundingClientRect().width+16:300;carEl.scrollBy({left:d*w,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+document.getElementById('car-prev').onclick=()=>step(-1);
+document.getElementById('car-next').onclick=()=>step(1);
+carEl.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+
+const vids=[...document.querySelectorAll('.reel .phone video')];
+const quiet=()=>vids.forEach(o=>{if(o.closest('.anim')){o.pause()}else{o.muted=true}o.closest('.phone').querySelector('.snd').hidden=false});
+document.querySelectorAll('.reel .phone').forEach(p=>{
+  const v=p.querySelector('video'),s=p.querySelector('.snd'),anim=!!p.closest('.anim');
+  p.addEventListener('click',()=>{
+    const active=anim?!v.paused:!v.muted;
+    quiet();
+    if(active)return;
+    v.muted=false;if(!anim)v.currentTime=0;v.play().catch(()=>{});s.hidden=true;
+  });
+});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('.reel:not(.anim) video').forEach(v=>{v.autoplay=false;v.pause()});
+
+const setLang=l=>{document.documentElement.lang=l;document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));try{localStorage.setItem('lang',l)}catch(_){}};
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+const fromHash=()=>{const h=location.hash.slice(1);if(h==='en'||h==='es')setLang(h)};
+let saved=null;try{saved=localStorage.getItem('lang')}catch(_){}
+setLang(saved||((navigator.language||'').toLowerCase().startsWith('es')?'es':'en'));
+fromHash();addEventListener('hashchange',fromHash);
+}
+</script>
+</body>
+</html>
